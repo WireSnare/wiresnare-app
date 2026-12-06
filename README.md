@@ -1,9 +1,9 @@
 # WireSnare downloads
 
-[WireSnare Free Beta 1.0.0 다운로드 / Download](https://github.com/WireSnare/wiresnare-downloads/releases/tag/v1.0.0)
+Download [WireSnare Free Beta 1.0.0 for Windows x64](https://github.com/WireSnare/wiresnare-downloads/releases/tag/v1.0.0).
 
-Windows x64용 Free Beta의 설치 파일(EXE), SHA-256 검증값, 변경 내역을 위 릴리즈에서 제공합니다. 설치 파일은 Windows 코드 서명이 없으며 자동 업데이트 피드는 제공하지 않습니다. 다운로드 페이지의 해시를 확인하고 테스트 환경에서 먼저 사용하세요.
+The release provides the EXE installer, a SHA-256 checksum manifest, and English release notes. The installer is not Windows code signed, and automatic updates are not available. Verify the SHA-256 hash before installing and try the Beta in a test environment first.
 
-The release above provides the Free Beta EXE installer for Windows x64, checksums, and release notes. The installer is not Windows code signed; no automatic update feed is provided. Verify SHA-256 before installing, and try the Beta in a test environment first.
+Pro Beta and Internal installers are not published in this repository. For product information and documentation, visit the [WireSnare website](https://wiresnare.site).
 
-Pro Beta와 Internal 설치 파일은 이 저장소에 공개하지 않습니다. 사용 안내: [WireSnare Web](https://wiresnare.site).
+GitHub automatically shows Source code (zip) and Source code (tar.gz) for each release. Those archives contain only this download repository's README, not the WireSnare application source. Use the EXE asset to install WireSnare.
