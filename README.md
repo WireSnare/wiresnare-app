@@ -4,10 +4,9 @@ WireSnare is a Windows tool for capturing, inspecting, and testing network traff
 
 ## Download
 
-Get the current public installer from the [WireSnare download page](https://wiresnare.site/download) or [GitHub Releases](https://github.com/WireSnare/wiresnare-app/releases). The currently published release is **WireSnare Free Beta 1.0.0 for Windows x64**. Install using the `-setup.exe` asset; GitHub's automatically generated “Source code” archives do not contain the application.
+The first public release, **WireSnare 1.0.1 Beta for Windows x64**, is in preparation. There is currently no public installer. Check the [official download page](https://wiresnare.site/download) or [GitHub Releases](https://github.com/WireSnare/wiresnare-app/releases) for the release status. GitHub's automatically generated “Source code” archives do not contain the application.
 
-The installer is currently unsigned. Compare its SHA-256 with the release's `SHA256SUMS.json` before installing. Automatic updates are not available for this published Free Beta release.
-
+The installer is not Windows code signed. When the release opens, compare its SHA-256 with the release's `SHA256SUMS.json` before installing.
 ## Documentation and support
 
 - [Product website](https://wiresnare.site)
@@ -20,4 +19,4 @@ Please omit credentials, session cookies, private keys, and captured traffic con
 
 ## Repository scope
 
-This repository contains public release metadata and community support files. It does not publish WireSnare's application source code or grant a source-code license. The existing Free Beta release remains available; Pro Beta and Internal builds are not public releases here.
+This repository contains public release metadata and community support files. It does not publish WireSnare's application source code or grant a source-code license. Pro Beta and Internal builds are not public releases here.
