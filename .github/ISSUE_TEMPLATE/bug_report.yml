@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible WireSnare problem
+title: "Bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "For security vulnerabilities, email support@wiresnare.site instead. Remove credentials and sensitive traffic before posting."
+  - type: input
+    id: version
+    attributes:
+      label: WireSnare version
+      placeholder: "For example, Free Beta 1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe the shortest sequence that shows the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows version and relevant capture mode or settings; omit secrets.
