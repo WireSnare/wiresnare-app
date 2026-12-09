@@ -9,13 +9,12 @@
 <p align="center">
   <a href="https://wiresnare.site">Website</a> ·
   <a href="https://wiresnare.site/docs.html">Documentation</a> ·
-  <a href="https://wiresnare.site/download.html">Download status</a> ·
+  <a href="https://wiresnare.site/download.html">Download</a> ·
+  <a href="https://wiresnare.site/releases.html">Release notes</a> ·
   <a href="https://github.com/WireSnare/wiresnare-app/issues">Issues</a>
 </p>
 
-WireSnare brings traffic capture, HTTP history, request inspection, and replay into one Windows workspace for authorized application and web security testing.
-
-> **Beta 1.0.1 is in preparation.** There is currently no public installer or public Pro checkout. See the [download page](https://wiresnare.site/download.html) for the current status.
+WireSnare gives authorized testers one place to follow the path from live traffic to a reproducible request: capture through Proxy or TUN, inspect request and response evidence, and send an edited request when needed.
 
 ## See the traffic you are testing
 
@@ -30,7 +29,6 @@ WireSnare brings traffic capture, HTTP history, request inspection, and replay i
 - **Capture traffic:** Use a local proxy or TUN mode to collect traffic from the applications you are testing.
 - **Inspect evidence:** Review HTTP(S), WebSocket, TCP, and UDP records. Search History and narrow the view with include and exclude Scope rules.
 - **Test requests:** Hold and inspect traffic in Intercept, then edit and resend HTTP requests in Request Lab.
-- **Extend the workflow with Pro:** Pro adds tools such as Discovery, Target Intelligence, Fuzzer, Scripts, Plugins, and an AI workspace. These features require a valid Pro license when available.
 
 ## From traffic to evidence
 
@@ -38,26 +36,20 @@ WireSnare brings traffic capture, HTTP history, request inspection, and replay i
 
 This diagram shows the user workflow rather than wire-level protocol details. Intercept is optional; Request Lab sends a new test request only when the user chooses to send it.
 
-The planned Windows installer is shared by Free and Pro. You can start with Free without a license key and activate Pro in the same application with a valid key. Feature availability and release status are described on the [product site](https://wiresnare.site) and in the [documentation](https://wiresnare.site/docs.html).
-
-## Download and updates
-
-The first public installer has **not** been published. When a release is available, use the [official download page](https://wiresnare.site/download.html) or this repository's [Releases](https://github.com/WireSnare/wiresnare-app/releases) section. A GitHub Draft release is a QA candidate, not a public download.
-
-Before installing a published build, compare its SHA-256 hash with the accompanying `SHA256SUMS.json`. The initial installer is not Windows code signed, so Windows may show a publisher or SmartScreen warning. GitHub's automatically generated **Source code** archives contain only this public repository, not the WireSnare application.
-
-## Documentation and support
+## Explore WireSnare
 
 | Resource | Link |
 | --- | --- |
-| Product overview | [wiresnare.site](https://wiresnare.site) |
+| Product and features | [wiresnare.site](https://wiresnare.site) |
 | User guides | [Documentation](https://wiresnare.site/docs.html) |
+| Availability and installation | [Download](https://wiresnare.site/download.html) |
 | Version history | [Release notes](https://wiresnare.site/releases.html) |
-| Bugs and feature requests | [GitHub Issues](https://github.com/WireSnare/wiresnare-app/issues) |
-| Private support and security reports | [support@wiresnare.site](mailto:support@wiresnare.site) · [Security policy](SECURITY.md) |
+| Editions and pricing | [Plans](https://wiresnare.site/pricing.html) |
 
-When opening a public issue, do not include credentials, session cookies, private keys, or captured traffic containing personal information. Report suspected security vulnerabilities privately using the [security policy](SECURITY.md).
+## Feedback and security
+
+Report bugs or suggest features in [GitHub Issues](https://github.com/WireSnare/wiresnare-app/issues). For private support or suspected vulnerabilities, use [support@wiresnare.site](mailto:support@wiresnare.site) and read the [security policy](SECURITY.md). Do not post credentials, session cookies, private keys, or sensitive captured traffic in public issues.
 
 ## Repository scope
 
-This repository contains public product information and community support files. It does **not** contain the WireSnare application source code or grant a source-code license. Pro and internal QA builds are not published here.
+This repository contains public product information and community support files. The application source code is maintained privately. GitHub's automatically generated **Source code** archives contain this repository, not the WireSnare application, and do not grant a license to its source code.

@@ -16,7 +16,7 @@
     <text x="44" y="171" fill="#c9d6e5" font-family="Segoe UI, Arial, sans-serif" font-size="21">See what your applications send.</text>
     <text x="44" y="205" fill="#a8bad0" font-family="Segoe UI, Arial, sans-serif" font-size="17">Capture traffic. Inspect evidence. Test requests.</text>
     <path d="M44 241H388" stroke="#38516b" stroke-width="1"/>
-    <text x="44" y="264" fill="#98acc4" font-family="Segoe UI, Arial, sans-serif" font-size="14">Windows desktop  /  Proxy + TUN  /  Free + Pro</text>
+    <text x="44" y="264" fill="#98acc4" font-family="Segoe UI, Arial, sans-serif" font-size="14">Windows desktop  /  Proxy + TUN  /  Traffic analysis</text>
 
     <path d="M552 150H617M1024 150H1080" stroke="#639dd4" stroke-width="2" stroke-linecap="round"/>
     <circle cx="552" cy="150" r="4" fill="#8ac4ff"/>
