@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">WireSnare</title>
+  <desc id="desc">요청과 응답을 네트워크 분석 작업 공간에서 살펴보는 WireSnare 소개 이미지.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1120" height="300" rx="18"/></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#23374d" stroke-width="1" opacity=".42"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="300" fill="#101d2e"/>
+    <rect x="510" width="610" height="300" fill="url(#grid)"/>
+    <path d="M0 299H1120" stroke="#314b66"/>
+    <path d="M42 68H66" stroke="#74b7ff" stroke-width="3" stroke-linecap="round"/>
+    <text x="42" y="129" fill="#f1f6fd" font-family="Malgun Gothic, Noto Sans KR, Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-2">WireSnare</text>
+    <text x="44" y="171" fill="#c9d6e5" font-family="Malgun Gothic, Noto Sans KR, Segoe UI, Arial, sans-serif" font-size="21">앱의 통신을 한눈에 살펴보세요.</text>
+    <text x="44" y="205" fill="#a8bad0" font-family="Malgun Gothic, Noto Sans KR, Segoe UI, Arial, sans-serif" font-size="17">트래픽 수집 · 패킷 분석 · 요청 테스트</text>
+    <path d="M44 241H388" stroke="#38516b" stroke-width="1"/>
+    <text x="44" y="264" fill="#98acc4" font-family="Malgun Gothic, Noto Sans KR, Segoe UI, Arial, sans-serif" font-size="14">Windows 데스크톱  /  Proxy + TUN  /  Free + Pro</text>
+
+    <path d="M552 150H617M1024 150H1080" stroke="#639dd4" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="552" cy="150" r="4" fill="#8ac4ff"/>
+    <circle cx="1080" cy="150" r="4" fill="#8ac4ff"/>
+    <rect x="617" y="34" width="407" height="232" rx="11" fill="#17283c" stroke="#3d5873"/>
+    <path d="M618 77H1023" stroke="#344d68"/>
+    <circle cx="640" cy="55" r="4" fill="#79b8ff"/>
+    <circle cx="656" cy="55" r="4" fill="#a48fee"/>
+    <text x="676" y="60" fill="#a6bdd5" font-family="Malgun Gothic, Noto Sans KR, Segoe UI, Arial, sans-serif" font-size="13">트래픽 보기</text>
+    <rect x="638" y="98" width="52" height="27" rx="5" fill="#214d43"/>
+    <text x="650" y="117" fill="#9de0b3" font-family="Consolas, monospace" font-size="14" font-weight="700">GET</text>
+    <text x="704" y="117" fill="#dce8f5" font-family="Consolas, monospace" font-size="15">/api/profile</text>
+    <text x="638" y="151" fill="#8eafe0" font-family="Consolas, monospace" font-size="14">Host:</text>
+    <text x="690" y="151" fill="#cbd9e8" font-family="Consolas, monospace" font-size="14">app.example</text>
+    <path d="M638 172H1003" stroke="#344d68"/>
+    <circle cx="648" cy="199" r="5" fill="#8bcee1"/>
+    <text x="666" y="204" fill="#dbe7f4" font-family="Consolas, monospace" font-size="14">HTTP/1.1</text>
+    <text x="765" y="204" fill="#9de0b3" font-family="Consolas, monospace" font-size="14">200 OK</text>
+    <text x="638" y="240" fill="#91a7bf" font-family="Malgun Gothic, Noto Sans KR, Segoe UI, Arial, sans-serif" font-size="12">예시 트래픽 · 실제 대상 데이터 없음</text>
+  </g>
+</svg>

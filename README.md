@@ -3,11 +3,14 @@
 </p>
 
 <p align="center">
+  <strong>English</strong> · <a href="README.ko.md">한국어</a>
+</p>
+
+<p align="center">
   <a href="https://wiresnare.site">Website</a> ·
   <a href="https://wiresnare.site/docs.html">Documentation</a> ·
   <a href="https://wiresnare.site/download.html">Download status</a> ·
-  <a href="https://github.com/WireSnare/wiresnare-app/issues">Issues</a> ·
-  <a href="#한국어-안내">한국어</a>
+  <a href="https://github.com/WireSnare/wiresnare-app/issues">Issues</a>
 </p>
 
 WireSnare brings traffic capture, HTTP history, request inspection, and replay into one Windows workspace for authorized application and web security testing.
@@ -17,7 +20,7 @@ WireSnare brings traffic capture, HTTP history, request inspection, and replay i
 ## See the traffic you are testing
 
 <p align="center">
-  <img src="https://wiresnare.site/assets/screenshots/workbench-en-960.webp" width="960" alt="WireSnare History with a selected HTTP request and side-by-side request and response viewers, using illustrative traffic" />
+  <img src="assets/workbench-framed-en.svg" width="960" alt="WireSnare application window on a blue desktop background, showing HTTP History and side-by-side request and response viewers with illustrative traffic" />
 </p>
 
 <p align="center"><sub>Actual WireSnare interface with illustrative traffic. No real target data is shown.</sub></p>
@@ -58,9 +61,3 @@ When opening a public issue, do not include credentials, session cookies, privat
 ## Repository scope
 
 This repository contains public product information and community support files. It does **not** contain the WireSnare application source code or grant a source-code license. Pro and internal QA builds are not published here.
-
----
-
-### 한국어 안내
-
-WireSnare는 Windows에서 네트워크 트래픽을 수집하고 요청·응답을 살펴보며 테스트하는 데스크톱 도구입니다. 이 저장소는 공개 제품 안내, 릴리즈 정보, 문제 제보를 위한 곳이며 앱 소스코드는 공개하지 않습니다. 첫 공개 버전인 **Beta 1.0.1은 준비 중**이고 현재 공개 설치 파일은 없습니다. 출시 상태는 [다운로드 페이지](https://wiresnare.site/download.html)에서 확인할 수 있습니다. 공개 이슈에는 인증 정보나 민감한 캡처 내용을 올리지 말고, 보안 문제는 [비공개로 제보](SECURITY.md)해 주세요.
