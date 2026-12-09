@@ -17,6 +17,21 @@ WireSnare is a desktop tool for examining requests and responses during authoriz
 - **Test requests:** Hold and inspect traffic in Intercept, then edit and resend HTTP requests in Request Lab.
 - **Extend the workflow with Pro:** Pro adds tools such as Discovery, Target Intelligence, Fuzzer, Scripts, Plugins, and an AI workspace. These features require a valid Pro license when available.
 
+## From traffic to evidence
+
+```mermaid
+flowchart LR
+    Client["Browser or application"] <-->|"Requests and responses"| Capture["WireSnare capture<br/>Proxy or TUN"]
+    Capture <-->|"Forwarded traffic"| Target["Authorized target"]
+    Capture -->|"Recorded traffic"| History["History"]
+    History --> Review["Inspect · search · Scope"]
+    History -->|"Copy request"| Lab["Request Lab"]
+    Lab -->|"Manual test request"| Capture
+    Capture -.->|"When enabled"| Intercept["Intercept · review and forward"]
+```
+
+This is a conceptual user workflow, not a wire-level protocol diagram. Intercept is optional; Request Lab sends a new test request when the user chooses to send it. The screenshot above uses illustrative traffic.
+
 The planned Windows installer is shared by Free and Pro. You can start with Free without a license key and activate Pro in the same application with a valid key. Feature availability and release status are described on the [product site](https://wiresnare.site) and in the [documentation](https://wiresnare.site/docs.html).
 
 ## Download and updates
