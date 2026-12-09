@@ -1,14 +1,26 @@
-# WireSnare
+<p align="center">
+  <img src="assets/readme-banner.svg" width="960" alt="WireSnare — see what your applications send. Capture traffic, inspect evidence, and test requests on Windows." />
+</p>
 
-**Capture, inspect, and test network traffic on Windows.**
+<p align="center">
+  <a href="https://wiresnare.site">Website</a> ·
+  <a href="https://wiresnare.site/docs.html">Documentation</a> ·
+  <a href="https://wiresnare.site/download.html">Download status</a> ·
+  <a href="https://github.com/WireSnare/wiresnare-app/issues">Issues</a> ·
+  <a href="#한국어-안내">한국어</a>
+</p>
 
-WireSnare is a desktop tool for examining requests and responses during authorized application and web security testing. It brings traffic capture, HTTP history, request editing, and replay into one workspace. This is the official public repository for release information and support; the application source is maintained privately.
+WireSnare brings traffic capture, HTTP history, request inspection, and replay into one Windows workspace for authorized application and web security testing.
 
-![WireSnare History and request/response viewer with illustrative traffic](https://wiresnare.site/assets/screenshots/workbench-en-960.webp)
+> **Beta 1.0.1 is in preparation.** There is currently no public installer or public Pro checkout. See the [download page](https://wiresnare.site/download.html) for the current status.
 
-*Application screenshot with illustrative traffic.*
+## See the traffic you are testing
 
-> **Release status:** WireSnare Beta 1.0.1 for Windows x64 is in preparation. There is currently no public installer or public Pro checkout. Check the [download page](https://wiresnare.site/download.html) for availability.
+<p align="center">
+  <img src="https://wiresnare.site/assets/screenshots/workbench-en-960.webp" width="960" alt="WireSnare History with a selected HTTP request and side-by-side request and response viewers, using illustrative traffic" />
+</p>
+
+<p align="center"><sub>Actual WireSnare interface with illustrative traffic. No real target data is shown.</sub></p>
 
 ## What WireSnare does
 
@@ -19,18 +31,9 @@ WireSnare is a desktop tool for examining requests and responses during authoriz
 
 ## From traffic to evidence
 
-```mermaid
-flowchart LR
-    Client["Browser or application"] <-->|"Requests and responses"| Capture["WireSnare capture<br/>Proxy or TUN"]
-    Capture <-->|"Forwarded traffic"| Target["Authorized target"]
-    Capture -->|"Recorded traffic"| History["History"]
-    History --> Review["Inspect · search · Scope"]
-    History -->|"Copy request"| Lab["Request Lab"]
-    Lab -->|"Manual test request"| Capture
-    Capture -.->|"When enabled"| Intercept["Intercept · review and forward"]
-```
+![Conceptual WireSnare traffic workflow: browser or app, Proxy or TUN, target, History, inspection, and Request Lab](assets/readme-workflow.svg)
 
-This is a conceptual user workflow, not a wire-level protocol diagram. Intercept is optional; Request Lab sends a new test request when the user chooses to send it. The screenshot above uses illustrative traffic.
+This diagram shows the user workflow rather than wire-level protocol details. Intercept is optional; Request Lab sends a new test request only when the user chooses to send it.
 
 The planned Windows installer is shared by Free and Pro. You can start with Free without a license key and activate Pro in the same application with a valid key. Feature availability and release status are described on the [product site](https://wiresnare.site) and in the [documentation](https://wiresnare.site/docs.html).
 
