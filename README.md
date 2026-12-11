@@ -19,16 +19,26 @@ WireSnare gives authorized testers one place to follow the path from live traffi
 ## See the traffic you are testing
 
 <p align="center">
-  <img src="assets/workbench-framed-en.svg" width="960" alt="WireSnare application window on a blue desktop background, showing HTTP History and side-by-side request and response viewers with illustrative traffic" />
+  <a href="assets/overview-en.png"><img src="assets/overview-en.png" width="720" alt="WireSnare History with a selected API search request and its response" /></a>
 </p>
 
-<p align="center"><sub>Actual WireSnare interface with illustrative traffic. No real target data is shown.</sub></p>
+<p align="center"><sub>Actual WireSnare interface with illustrative traffic. Click to view at full size; no real target data is shown.</sub></p>
 
 ## What WireSnare does
 
 - **Capture traffic:** Use a local proxy or TUN mode to collect traffic from the applications you are testing.
 - **Inspect evidence:** Review HTTP(S), WebSocket, TCP, and UDP records. Search History and narrow the view with include and exclude Scope rules.
 - **Test requests:** Hold and inspect traffic in Intercept, then edit and resend HTTP requests in Request Lab.
+
+## Screens from the workspace
+
+| Request Lab | Intercept |
+| --- | --- |
+| <a href="assets/request-lab-en.png"><img src="assets/request-lab-en.png" width="320" alt="Request Lab editing a request beside its response" /></a> | <a href="assets/intercept-en.png"><img src="assets/intercept-en.png" width="320" alt="Intercept holding three requests with the selected request visible" /></a> |
+| **Target Intelligence** | **Theme settings** |
+| <a href="assets/target-en.png"><img src="assets/target-en.png" width="320" alt="Target Intelligence showing host relationships at depth three" /></a> | <a href="assets/settings-en.png"><img src="assets/settings-en.png" width="320" alt="Settings with a selected Custom theme" /></a> |
+
+<sub>These images show current application UI with illustrative traffic and settings. They do not show a live capture or measure performance.</sub>
 
 ## From traffic to evidence
 

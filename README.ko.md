@@ -19,16 +19,26 @@ WireSnare는 허가된 앱·웹 보안 테스트에서 실시간 트래픽을 �
 ## 테스트 중인 트래픽을 한눈에
 
 <p align="center">
-  <img src="assets/workbench-framed-ko.svg" width="960" alt="푸른 배경 위에 떠 있는 WireSnare 창. 예시 HTTP History와 나란히 표시된 요청·응답 화면" />
+  <a href="assets/overview-ko.png"><img src="assets/overview-ko.png" width="720" alt="API 검색 요청과 응답을 선택해 보여주는 WireSnare History 화면" /></a>
 </p>
 
-<p align="center"><sub>실제 WireSnare 화면에 예시 트래픽을 표시했습니다. 실제 대상 데이터는 포함하지 않았습니다.</sub></p>
+<p align="center"><sub>실제 WireSnare UI에 예시 트래픽을 표시했습니다. 클릭하면 원본 크기로 볼 수 있으며 실제 대상 데이터는 포함하지 않았습니다.</sub></p>
 
 ## 주요 기능
 
 - **트래픽 수집:** 로컬 프록시 또는 TUN 모드로 테스트 중인 앱의 통신을 수집합니다.
 - **기록 분석:** HTTP(S), WebSocket, TCP, UDP 기록을 살펴봅니다. History 검색과 포함·제외 Scope 규칙으로 볼 대상을 좁힙니다.
 - **요청 테스트:** Intercept에서 트래픽을 보류·검토하고, Request Lab에서 HTTP 요청을 수정해 다시 보냅니다.
+
+## 작업 화면 살펴보기
+
+| Request Lab | Intercept |
+| --- | --- |
+| <a href="assets/request-lab-ko.png"><img src="assets/request-lab-ko.png" width="320" alt="요청을 수정하고 응답을 나란히 확인하는 Request Lab" /></a> | <a href="assets/intercept-ko.png"><img src="assets/intercept-ko.png" width="320" alt="요청 세 건을 보류하고 선택한 내용을 보여주는 Intercept" /></a> |
+| **Target Intelligence** | **테마 설정** |
+| <a href="assets/target-ko.png"><img src="assets/target-ko.png" width="320" alt="관계 단계 3을 선택한 Target Intelligence Host 관계도" /></a> | <a href="assets/settings-ko.png"><img src="assets/settings-ko.png" width="320" alt="Custom 테마를 선택한 설정 화면" /></a> |
+
+<sub>현재 앱 UI와 시연용 예시 데이터로 만든 이미지입니다. 실제 수집 장면이나 성능 측정 결과는 아닙니다.</sub>
 
 ## 트래픽에서 분석 기록까지
 
